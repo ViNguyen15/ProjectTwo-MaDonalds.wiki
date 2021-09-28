@@ -41,7 +41,7 @@ Welcome to the ProjectZero wiki!
 * [StandUp 9-23](https://github.com/ViNguyen15/ProjectTwo-MaDonalds/wiki/StandUp-9-23)
 * [StandUp 9-24](https://github.com/ViNguyen15/ProjectTwo-MaDonalds/wiki/Standup-9-24)
 * [StandUp 9-27](https://github.com/ViNguyen15/ProjectTwo-MaDonalds/wiki/StandUp-9-27)
-
+* [StandUp 9-28](https://github.com/ViNguyen15/ProjectTwo-MaDonalds/wiki/Standup-9-28)
 
 
 
